@@ -27,7 +27,17 @@ Inform git of the user to perform tasks on behalf of:
 - `git config --global user.name "NameHere"`
 - `git config --global user.email "NameHere@gmail.com"`
 
-**Note:** Use `global` to set the username and e-mail for **every repository** on your computer. Omit if just want to set it for the current repo.
+**Note:** Use `global` to set the username and e-mail for **every repository** on your computer. Omit if just want to set it for the current repo.1
+
+### SSH
+
+1. Run `ssh-keygen -t rsa`
+    - Accept defaults
+1. Run `ssh-add`
+1. Run `pbcopy < ~/.ssh/id_rsa.pub` to copy key to clipboard.
+1. Open up GitHub and past in key. 
+
+
 
 ## IDE
 
