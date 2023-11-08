@@ -31,13 +31,21 @@ Inform git of the user to perform tasks on behalf of:
 
 ### SSH
 
-1. Run `ssh-keygen -t rsa`
-    - Accept defaults
+To create a new SSH key pair, run the "ssh-keygen" utility on your local machine. The "ssh-keygen" utility is available on all major operating systems. 
+
+Check if you have a preexisting SSH key for some reason in terminal: `ls ~/.ssh/id_rsa`.  
+If you see the message **No such file or directory**, you don't have an SSH key yet.  
+
+1. Run `ssh-keygen -t rsa` (note: the `-t` flag is used to specify type of key to create, in this case, [rsa](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) format.)
+    - Accept defaults: 
+        - A default path and file name are suggested in parentheses
+        - For example: /home/user_name/.ssh/id_rsa
+        - To accept the default path and file name, press Enter
 1. Run `ssh-add`
 1. Run `pbcopy < ~/.ssh/id_rsa.pub` to copy key to clipboard.
 1. Open up GitHub and past in key. 
 
-
+To view the public key, run in terminal: `cat ~/.ssh/id_rsa.pub`.
 
 ## IDE
 
